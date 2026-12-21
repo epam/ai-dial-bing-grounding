@@ -22,6 +22,9 @@ RUN apk update && apk upgrade --no-cache libcrypto3 libssl3 openssl zlib
 
 # CVE-2023-52425
 RUN apk upgrade --no-cache libexpat
+# CVE-2026-107364, CVE-2026-112315..112323, CVE-2026-118380, CVE-2026-119079,
+# CVE-2026-40355, CVE-2026-40356, CVE-2026-71199, CVE-2026-71200
+RUN apk upgrade --no-cache krb5-libs
 # CVE-2026-23949
 RUN pip install setuptools==80.10.2
 # CVE-2026-24049
